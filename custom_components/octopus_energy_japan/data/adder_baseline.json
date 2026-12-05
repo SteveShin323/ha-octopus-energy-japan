@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://octopusenergy.co.jp/terms",
-  "fetched_at": "2026-11-05T11:26:21.792470Z",
+  "fetched_at": "2026-12-05T12:31:58.158699Z",
   "renewable_energy_levy": [
     {
       "valid_from": "2024-04-30T15:00:00Z",
@@ -353,6 +353,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "6.19",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "6.03",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "02": [
@@ -685,6 +691,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "6.63",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "6.85",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "03": [
@@ -1017,6 +1029,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "8.00",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "8.44",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "04": [
@@ -1349,6 +1367,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "5.38",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "5.89",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "05": [
@@ -1681,6 +1705,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "4.77",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "4.67",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "06": [
@@ -2013,6 +2043,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "5.30",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "5.54",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "07": [
@@ -2345,6 +2381,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "7.08",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "7.13",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "08": [
@@ -2677,6 +2719,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "5.43",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "5.37",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ],
     "09": [
@@ -3009,6 +3057,12 @@
         "valid_to": "2026-12-31T15:00:00Z",
         "price_inc_tax": "2.92",
         "source_url": "https://a.storyblok.com/f/122730/x/dd17ebe620/2026-12.pdf"
+      },
+      {
+        "valid_from": "2026-12-31T15:00:00Z",
+        "valid_to": "2027-01-31T15:00:00Z",
+        "price_inc_tax": "3.00",
+        "source_url": "https://a.storyblok.com/f/122730/x/6df80f2ce4/2027-01.pdf"
       }
     ]
   },
